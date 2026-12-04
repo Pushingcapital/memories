@@ -1,0 +1,32 @@
+# John / J&J Roofing financing packet continuity
+
+- Canonical local packet: `/Users/emmanuelhaddad/Documents/Codex/2026-10-16-john-jnj-financing-packet`.
+- Preserve separate roles for John, J&J Roofing, borrower, taxpayer, signer, operator, artifact owner, and recipient; website Golden Record verification remains blocked behind secure access.
+- Emmanuel/Pushing Capital Cloudflare and John/J&J Roofing Cloudflare are separate realms. Never treat access, identity, records, tokens, routes, or provider state in one realm as authority for the other.
+- Emmanuel/Pushing Capital QuickBooks and John/J&J Roofing QuickBooks are also separate realms. Pushing Capital connector evidence must never be used as J&J provider authority; J&J requires fresh company and realm verification on John’s own authorized lane.
+- Historical identity matching was alias-aware. Do not rely on name-only, retired, synthetic, or OCR-derived candidates.
+- Read-only Google Drive and Gmail retrieval worked. John’s iMac was reachable. Live J&J QuickBooks refresh remains blocked by missing local authorization; the Mac Studio Intuit connection belongs to a different company.
+- Packet validation: 154 files excluding manifest controls, 153 unique content hashes, and no PDF, XLSX, or JSON validation failures. Ten business-bank statement semantic checks passed.
+- Strongest combined package: revision-3 2025/2026 YTD financial and tax PDF plus combined workpapers. It is a preparation package, not filed-return proof.
+- Strongest filed personal-tax set: 2024 return copy, IRS Return Transcript, IRS Record of Account Transcript, and e-file acceptance artifact.
+- Strongest business-financial set: eight dated QuickBooks reports for 2025 and 2026 YTD with source manifest and independent readbacks. They are provisional and not a live October 16 refresh.
+- Current gaps include live canonical website identity, live J&J QuickBooks, filed 2024 business return, filed 2025 returns, bank statements after April 2026, current AR/AP aging, WIP/backlog, debt schedule, signer authority, insurance, collateral evidence, and a fully executed current loan agreement.
+- No submission, sharing, provider mutation, source alteration, credential entry, filing, payment, or financing application occurred.
+- Next safe step: authenticate locally to the website and J&J QuickBooks, refresh evidence read-only, then produce a lender-specific packet for borrower review before any submission.
+- Canonical control and billing supplement: `/Users/emmanuelhaddad/Documents/Codex/2026-10-16-john-jnj-control-and-billing-audit`.
+- Pushing Capital QuickBooks is connected, but no current John/J&J customer match was found. John/J&J QuickBooks remains a separate realm and its live read is blocked by a missing local Keychain token.
+- No verified current amount owed to Pushing Capital is established. The existing fee ledger is proposal evidence only and must not be treated as an invoice or receivable.
+- John’s iMac, Jarvis filesystem, and restricted bridge are reachable, but Jarvis model control is not established because the visible Claude session is logged out.
+- Charles is live and healthy on John’s MacBook. Keep John’s Charles lane separate from the Charles workstation on Emilia’s MacBook, and do not let either lane inherit Cloudflare, QuickBooks, or credential authority.
+- No remote code deployment, login, invoice creation, invoice send, Cloudflare deployment, lender submission, document upload, or external message occurred during the control audit.
+- Draft-only billing authorization packet: `/Users/emmanuelhaddad/Documents/Codex/2026-10-16-john-jnj-draft-billing-authorization`.
+- Corporate records support J&J Roofing LLC as the billing candidate, subject to current customer confirmation.
+- Only the business financing/lender-readiness and tax-record/financial-evidence proposal lanes were selected for retrospective fixed-fee authorization. Personal, vehicle, third-party, separate-venture, unclosed-loan, operations-plan, and systems-integration work remain excluded or separately unpriced.
+- The pro-forma remains not posted, not sent, not accepted, and not due. No QuickBooks customer, invoice, payment instruction, message, upload, or provider mutation was created.
+- Read-only Pushing Capital QuickBooks settings confirmed the existing Services item, Net 15 availability, and a tax-disabled realm. These are explicit draft defaults only; no accounting write occurred.
+- The exact owner approval language for a name-only customer and unsent QuickBooks draft is stored in the billing authorization packet.
+- Canonical complete-work digest: `/Users/emmanuelhaddad/Documents/Codex/2026-10-16-john-jnj-complete-work-digest`.
+- The October 16 review processed 1,732 unique newly observed Messages with zero duplicate GUIDs using `gpt-5.6-sol` at high reasoning; all source rows were included and only paraphrased digests were retained.
+- The complete ledger marks 30 distinct workstreams by evidence and completion state. The earlier two-lane pro-forma is now on hold because it did not cover the full scope; it remains unposted, unsent, unaccepted, and not due.
+- Keep J&J business, John personal, Pushing Metal, Gary or third-party, flood-program, and nonbillable relationship/support work in separate payer and billing lanes until ownership and fee terms are verified.
+- Message evidence indicates credential or session rotation is needed, but no secret values were copied and no rotation, provider mutation, submission, send, or accounting write was performed.

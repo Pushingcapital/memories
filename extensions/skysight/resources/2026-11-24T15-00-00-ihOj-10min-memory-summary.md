@@ -1,0 +1,27 @@
+---
+title: Claude Code settings diagnosis remains open
+description: You left Claude Code open on a diagnosis of a local settings warning. The proposed fix was truncated in Terminal, and no settings change was visible.
+applications: [com.apple.Terminal]
+---
+
+## Memory summary
+
+The user’s Terminal remained on a Claude Code response about a local settings issue. Claude reported finding a problem in the allow list and presenting a proposed fix for the user’s decision, but the visible response ended before the details. No further interaction or settings change was visible.
+
+### Relevant prior context
+
+Earlier summaries recorded a successful Claude Code login after an expired session and an investigation of the `mcp__*` rule in `permissions.allow`. An earlier diagnosis reported that the wildcard needed a literal MCP server prefix.
+
+### Important non-obvious context about the user
+
+- `/Users/emmanuelhaddad/.claude/settings.local.json` — the file Claude inspected; its visible response reported 889 allow rules.
+- `permissions.allow` and `mcp__*` — the setting and rule associated with the earlier warning.
+
+## Recording summary
+
+The same Claude Code Terminal view appeared throughout the period. It showed the earlier successful login and Claude’s statement that it had found the settings problem. The complete proposed change and its outcome remain unknown because the captured response was truncated.
+
+## Citations
+
+- /Users/emmanuelhaddad/Library/Group Containers/2DC432GLL2.com.openai.sky.CUAService/Library/Caches/ComputerUse/Skysight/segments/2026-11-24T15-00-00Z/events.jsonl
+- /Users/emmanuelhaddad/.codex/memories/extensions/skysight/resources/2026-11-24T14-50-00-dXmO-10min-memory-summary.md

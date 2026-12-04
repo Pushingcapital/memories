@@ -1,0 +1,8 @@
+# Client Deal Room Shortcut brain federation
+
+- The local `pushing-client-deal-room-shortcuts` plugin is version `0.4.0` and models 15 source-linked brains in a fixed 10-stage preflight: Pushing Memory, Golden Record, Association Intelligence, Person Situation Router, Terraform Subscription Intelligence, the David Connected Monitoring Sheet, Client Deal Rooms Sites, fleet binding, Apple Shortcuts, and fresh owner approval.
+- Cross-plane joins use only six governed references: `customer_ref`, `situation_ref`, `request_id`, `source_pointer`, `target_binding_ref`, and `approval_id`. Raw private bodies, client rows, message bodies, and secret values are excluded.
+- A live bounded workbook check on 2026-07-28 found 60 tabs and re-read seven Shortcut control/API surfaces with at most 25 rows per tab. No Sheet cells were changed and no client rows were copied.
+- Verification passed 20 plugin tests and 7 site/API tests. The local Sites build exposes public-safe numbered catalog, brain-gate, and keys-only preview routes; it has not been saved or deployed.
+- Execution remains blocked by six current conditions: authenticated Golden Record verification, unavailable current Association Intelligence reads, a Person Situation Router scope mismatch, public Sites access, unresolved remote target binding, and the missing dedicated adapter for proposed Shortcut `201`.
+- Teaching proposal `LESSON-20260728-002` may teach the numbered `201` dictionary contract only after explicit owner ratification. That approval does not authorize an outbound message, Shortcut creation, device run, Sheet write, Sites access change, save, or deployment.

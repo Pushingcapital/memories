@@ -1,0 +1,9 @@
+# Charles memory refresh requested by owner
+
+On 2026-10-04, user said “bring them current” after Charles memory retrieval. Updated local agent-memory status, connection map, host observation and index; the current source-linked record is `/Users/emmanuelhaddad/PushingCapital/agent-memory/local/CHARLES_CURRENT.md`. Originals are preserved in `/Volumes/Fresh SanDisk SSD/.codex-work/charles-memory-refresh-20261004/before/`.
+
+Fresh evidence: John's MacBook SSH and Desk health work, native Astra work is idle, foreground configured default is separately Gemini (cached catalog), and local Qwen is available. Source hashes match October 4's 03:12 UTC install adding bounded prior-context retrieval and deterministic Memory responses. No new inference ran. Emilia's established archive host is offline and timed out from Studio/John, so its source contents remain unrefreshed. The September owner reference is still historical and pending owner review.
+
+Studio local searches and cloud memory previews work; Cloudflare list/sample reads verify a 42,509-vector index. Google Sheet access returns 403; six BigQuery metadata reads require reauthentication. R2 was not re-tested. Local counts are not corpus completeness or freshness proof. Later September receipts establish memory installation, direct archive retrieval, and a physical microphone test; final September live acceptance was only running. Always-on voice is currently off.
+
+No remote memory update, vector ingestion, provider write, authentication change, service restart, send or paid compute occurred. RunPod stays intentionally stopped. This note corrects stale capability/access claims; it does not grant authority or imply synchronized archives. See the current record and timestamped metadata receipts before reusing drift-prone facts.
